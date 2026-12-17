@@ -59,44 +59,53 @@ Introduce user authentication.
 👨‍💻 Author
 
 📸 Output / Screenshots
+<img width="1361" height="718" alt="image" src="https://github.com/user-attachments/assets/30401382-0c47-4397-842b-9c6b212b45ee" />
 
 The Project Expense Tracker provides a simple and user-friendly interface for managing project expenses.
 
 1. Main Menu
-
-Displays the available options for managing project expenses.
+<img width="656" height="176" alt="image" src="https://github.com/user-attachments/assets/ac27735d-ac48-4079-9158-7ecd692c0d20" />
 
 2. Add Expense
 
-Allows users to enter expense details such as expense name, amount, date, and category.
+<img width="668" height="519" alt="image" src="https://github.com/user-attachments/assets/02e6d2ba-8fc1-42fb-ba82-11bcab355090" />
+
 
 3. View Expenses
 
-Displays all the recorded project expenses in an organized format.
+<img width="662" height="450" alt="image" src="https://github.com/user-attachments/assets/d53f1af9-ea72-4dd4-a7ad-8810e7b1a339" />
+
 
 4. Total Expense Summary
 
-Calculates and displays the total expenses incurred during the project.
+<img width="664" height="706" alt="image" src="https://github.com/user-attachments/assets/98a5eff4-2c9f-43f5-82d0-6d9d082b0900" />
+
 
 5. Final Output
 
-Provides an overview of all project expenses, helping users monitor and manage their budget effectively.
+<img width="664" height="461" alt="image" src="https://github.com/user-attachments/assets/597f8d5d-51f1-4f6b-824a-0456791ba65c" />
+
 
 Sample Output
 text
 =================================
       PROJECT EXPENSE TRACKER
 =================================
-1. Add Expense
-2. View Expenses
-3. Calculate Total Expenses
-4. Exit
+1. Category.
+2. Amount.
+3. Description.
+4. Date Format.
+5. Date.
+6. Add Expense
+7. Summery by Cattegory
+8. Exit.
 
 Enter your choice: 1
 
 Enter Expense Name: Transportation
 Enter Amount: 500
-Enter Date: 03-11-2026
+Enter Date: 17-12
+-2026
 
 Expense added successfully!
 
@@ -106,7 +115,7 @@ Expense added successfully!
 Total Expenses: ₹500
 =================================
 Output is this:
-<img width="1358" height="708" alt="image" src="https://github.com/user-attachments/assets/af7c12e7-dd46-4011-8c70-43ac373bb563" />
+<img width="1361" height="718" alt="image" src="https://github.com/user-attachments/assets/30401382-0c47-4397-842b-9c6b212b45ee" />
 
 
 
@@ -121,3 +130,4 @@ Author or Team members list:
       5.Arpita Sasmal
 
 Thank you for visiting my Project Expense Tracker!
+            Thank you Everyone!......
